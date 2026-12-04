@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <title> My first webpage </title>
+        <script>
+            function button_func (){
+                document.getElementById("butt").style.display = "none";
+                var i = Math.floor(Math.random() * 1000 + 100);
+                document.getElementById("demo").innerHTML = ("num of 'div's = " + i);
+                var x;
+                for(x = 0; x < i; x++){
+                    document.getElementById("bod").innerHTML += ("<div id = \"div" + x + "\" onmouseover=\"myfunc('div" + x + "')\"></div>");
+                }
+            }
+            function myfunc(id_num){
+                var r = Math.floor(Math.random() * 256), g = Math.floor(Math.random() * 256),
+                b = Math.floor(Math.random() * 256);
+                var w = Math.floor(Math.random() * 100 + 100), h = Math.floor(Math.random() * 100 + 100);
+                document.getElementById(id_num).style.width = w + 'px';
+                document.getElementById(id_num).style.height = h + 'px';
+                document.getElementById(id_num).style.backgroundColor = "rgb(" + r + ", " + g + ", " + b + ")";
+                var top_mar = Math.floor(Math.random() * 450 + 80 - h), left_mar = Math.floor(Math.random() * 1200 + 100 - w);
+                document.getElementById(id_num).style.marginTop = top_mar + 'px';
+                document.getElementById(id_num).style.marginLeft = left_mar + 'px';
+            }
+        </script>
+    </head>
+    <body id = "bod">
+        <style>
+            div{
+                background-color:rebeccapurple;
+                width: 250px;
+                height: 100px;
+                margin-left: 30px;
+                margin-top: 40px;
+                position: absolute;
+            }
+        </style>
+        <button onclick="button_func()" id = "butt"> Generate random "Div"s </button>
+        <p id = "demo"></p>
+    </body>
+</html>

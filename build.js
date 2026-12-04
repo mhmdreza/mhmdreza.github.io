@@ -403,6 +403,7 @@ const html = `<!DOCTYPE html>
 <footer style="position:relative;z-index:1;border-top:1px solid var(--border);">
   <div style="max-width:1180px;margin:0 auto;padding:30px 32px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;font-size:13.5px;color:var(--faint);">
     <div>© ${esc(d.meta.year)} ${esc(d.name.first)} ${esc(d.name.last)}</div>
+    <a href="/first-webpage.html" style="font-family:'JetBrains Mono',monospace;transition:color .2s;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--faint)'">my first webpage ↗</a>
     <div style="font-family:'JetBrains Mono',monospace;">${esc(d.footer.built)}</div>
   </div>
 </footer>
@@ -687,6 +688,9 @@ function render404() {
 const outDir = 'dist';
 if (!fs.existsSync(outDir)) fs.mkdirSync(outDir);
 fs.writeFileSync(path.join(outDir, 'index.html'), html, 'utf8');
+// First webpage: shipped verbatim from test.html (no edits), served as its own page.
+fs.copyFileSync('test.html', path.join(outDir, 'first-webpage.html'));
+console.log('Built dist/first-webpage.html');
 fs.copyFileSync('snake_dark.svg', path.join(outDir, 'favicon.svg'));
 // Resume + interview book live in tracked downloads/ (written by generate_cv.py / build_public_book.py).
 if (fs.existsSync('downloads')) fs.cpSync('downloads', path.join(outDir, 'downloads'), { recursive: true });
