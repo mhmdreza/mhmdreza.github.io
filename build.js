@@ -535,7 +535,7 @@ const html = `<!DOCTYPE html>
 // ─── Console ──────────────────────────────────────────────────────────────────
 console.log(
   '%c[mrj]%c 2026/06/19 main.go:1  %chey, you open devtools too.%c\\n\\n' +
-  '  role      \\u2192  AI Software Engineer \\u00b7 Go & Backend\\n' +
+  '  role      \\u2192  Software Engineer \\u00b7 Balad (maps & navigation)\\n' +
   '  stack     \\u2192  Go, Python, Django, LLMs, Event Streaming\\n' +
   '  location  \\u2192  Tehran, Iran  \\u00b7  open to remote\\n' +
   '  github    \\u2192  github.com/mhmdreza\\n' +

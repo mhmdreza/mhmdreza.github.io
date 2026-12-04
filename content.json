@@ -21,11 +21,11 @@
     "resume": "/downloads/Mohamad_Reza_Jafarzade_CV.pdf"
   },
   "currentRole": {
-    "title": "AI Software Engineer",
-    "company": "Heisenberg Network (Noraya)",
-    "companyUrl": "https://heisenberg.so",
-    "description": "Building Go-based backend services for AI-powered data retrieval and real-time market intelligence — LLMs, data pipelines, and event streaming at scale across prediction markets.",
-    "tags": ["Go", "WebSockets", "LLMs", "Kafka", "MCP", "Stripe"]
+    "title": "Software Engineer",
+    "company": "Balad",
+    "companyUrl": "https://balad.ir",
+    "description": "Software engineer on the end-user team at Balad, Iran's maps and navigation app.",
+    "tags": ["Maps & Navigation", "APIs", "Backend"]
   },
   "stats": [
     { "value": "8+", "label": "Years building software" },
@@ -35,7 +35,18 @@
   ],
   "experience": [
     {
-      "period": "Mar 2026 — Present",
+      "period": "Nov 2026 — Present",
+      "location": "Tehran",
+      "title": "Software Engineer",
+      "titleSuffix": "· End-user team",
+      "company": "Balad",
+      "bullets": [
+        "Software engineer on the end-user team at Balad, Iran's maps and navigation app.",
+        "Working on the services and APIs behind the end-user experience."
+      ]
+    },
+    {
+      "period": "Mar 2026 — Nov 2026",
       "location": "Canada · Remote",
       "title": "AI Software Engineer",
       "company": "Heisenberg Network (Noraya)",
@@ -103,7 +114,7 @@
     },
     {
       "showInPdf": false,
-      "badge": "Market Intelligence · Mar 2026 — Now",
+      "badge": "Market Intelligence · Mar 2026 — Nov 2026",
       "title": "Heisenberg Network",
       "url": "https://heisenberg.so",
       "description": "Real-time market intelligence platform — a WebSocket streaming service for live event subscriptions with wallet-based billing and filter routing, paired with an LLM-powered semantic retrieval API that maps natural-language queries to SQL via agent selection. Kafka pipelines ingest live data from multiple prediction market platforms.",
