@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>http://localhost:3000</loc>
+<xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000" />
+<xhtml:link rel="alternate" hreflang="de" href="http://localhost:3000/de" />
+</url>
+<url>
+<loc>http://localhost:3000/courts</loc>
+<xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/courts" />
+<xhtml:link rel="alternate" hreflang="de" href="http://localhost:3000/de/courts" />
+</url>
+<url>
+<loc>http://localhost:3000/book</loc>
+<xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/book" />
+<xhtml:link rel="alternate" hreflang="de" href="http://localhost:3000/de/book" />
+</url>
+<url>
+<loc>http://localhost:3000/training</loc>
+<xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/training" />
+<xhtml:link rel="alternate" hreflang="de" href="http://localhost:3000/de/training" />
+</url>
+<url>
+<loc>http://localhost:3000/events</loc>
+<xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/events" />
+<xhtml:link rel="alternate" hreflang="de" href="http://localhost:3000/de/events" />
+</url>
+<url>
+<loc>http://localhost:3000/lounge</loc>
+<xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/lounge" />
+<xhtml:link rel="alternate" hreflang="de" href="http://localhost:3000/de/lounge" />
+</url>
+<url>
+<loc>http://localhost:3000/sponsoring</loc>
+<xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/sponsoring" />
+<xhtml:link rel="alternate" hreflang="de" href="http://localhost:3000/de/sponsoring" />
+</url>
+<url>
+<loc>http://localhost:3000/contact</loc>
+<xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/contact" />
+<xhtml:link rel="alternate" hreflang="de" href="http://localhost:3000/de/contact" />
+</url>
+<url>
+<loc>http://localhost:3000/about</loc>
+<xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/about" />
+<xhtml:link rel="alternate" hreflang="de" href="http://localhost:3000/de/about" />
+</url>
+<url>
+<loc>http://localhost:3000/faq</loc>
+<xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/faq" />
+<xhtml:link rel="alternate" hreflang="de" href="http://localhost:3000/de/faq" />
+</url>
+<url>
+<loc>http://localhost:3000/vouchers</loc>
+<xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/vouchers" />
+<xhtml:link rel="alternate" hreflang="de" href="http://localhost:3000/de/vouchers" />
+</url>
+<url>
+<loc>http://localhost:3000/impressum</loc>
+<xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/impressum" />
+<xhtml:link rel="alternate" hreflang="de" href="http://localhost:3000/de/impressum" />
+</url>
+<url>
+<loc>http://localhost:3000/agb</loc>
+<xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/agb" />
+<xhtml:link rel="alternate" hreflang="de" href="http://localhost:3000/de/agb" />
+</url>
+<url>
+<loc>http://localhost:3000/hausordnung</loc>
+<xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/hausordnung" />
+<xhtml:link rel="alternate" hreflang="de" href="http://localhost:3000/de/hausordnung" />
+</url>
+<url>
+<loc>http://localhost:3000/datenschutz</loc>
+<xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/datenschutz" />
+<xhtml:link rel="alternate" hreflang="de" href="http://localhost:3000/de/datenschutz" />
+</url>
+<url>
+<loc>http://localhost:3000/widerruf</loc>
+<xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/widerruf" />
+<xhtml:link rel="alternate" hreflang="de" href="http://localhost:3000/de/widerruf" />
+</url>
+</urlset>

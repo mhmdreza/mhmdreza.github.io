@@ -1,0 +1,20 @@
+1:"$Sreact.fragment"
+2:I[1994,["/prj/volea/_next/static/chunks/0pml3m_wtd4yu.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+7:I[1994,["/prj/volea/_next/static/chunks/0pml3m_wtd4yu.js"],"ViewportBoundary"]
+8:I[1994,["/prj/volea/_next/static/chunks/0pml3m_wtd4yu.js"],"MetadataBoundary"]
+9:I[98147,["/prj/volea/_next/static/chunks/0pml3m_wtd4yu.js"],"IconMark"]
+b:I[96319,["/prj/volea/_next/static/chunks/0pml3m_wtd4yu.js"],"default"]
+c:I[33321,["/prj/volea/_next/static/chunks/0pml3m_wtd4yu.js"],"default"]
+6:X
+e:X
+e:C
+0:{"buildId":"9sGQb-3ee5cYeRh7t-f1d","data":[{"rsc":["$","$1","c",{"children":[null,null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":"$@5","staleTime":"$6","varyParams":null},{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L7",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L8",null,{"children":["$","$3",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Out of Bounds — Volea Padel Club Lindenau"}],["$","meta","1",{"name":"description","content":"The page you're looking for doesn't exist or has moved."}],["$","link","2",{"rel":"icon","href":"/prj/volea/icon.svg?icon.21fasngnuoh7t.svg","sizes":"any","type":"image/svg+xml"}],["$","$L9","3",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"isPartial":"$@a","staleTime":"$6","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"isPartial":"$@d","staleTime":"$6","varyParams":"$e"}],"isUpgradeableISRFallback":false,"a":"$@f","rootVaryParams":null,"needsRuntimeRequest":"$@10"}
+4:null
+10:true
+6:300
+6:C
+f:0
+a:"$undefined"
+d:"$undefined"
+5:"$undefined"

@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:I[1994,["/prj/volea/_next/static/chunks/1f09hdzg1zjb8.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+7:I[1994,["/prj/volea/_next/static/chunks/1f09hdzg1zjb8.js"],"ViewportBoundary"]
+8:I[1994,["/prj/volea/_next/static/chunks/1f09hdzg1zjb8.js"],"MetadataBoundary"]
+6:X
+1a:X
+1a:C
+0:{"buildId":"9sGQb-3ee5cYeRh7t-f1d","data":[{"rsc":["$","$1","c",{"children":[["$","section",null,{"className":"py-16 pt-10 pb-16 sm:pt-20","children":["$","div",null,{"className":"mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8","children":["$","div",null,{"className":"max-w-prose","children":[["$","div",null,{"className":"flex flex-col gap-3","children":[["$","p",null,{"className":"text-muted-foreground text-xs font-semibold tracking-[0.2em] uppercase","children":"Rechtliches"}],["$","span",null,{"aria-hidden":"true","className":"bg-primary h-0.5 w-16 rounded-full"}],["$","h1",null,{"className":"font-display tracking-tight text-balance hyphens-auto text-4xl leading-[0.95] font-extrabold [font-stretch:115%] sm:text-6xl","children":"Impressum"}],"$undefined"]}],["$","div",null,{"className":"border-border bg-muted/40 flex flex-col gap-2 rounded-lg border px-6 py-5 text-sm mt-8","children":[["$","div",null,{"className":"text-pretty","children":[false,["$","p",null,{"className":"text-muted-foreground italic","children":"Dies ist ein Arbeitsentwurf, der vor dem Go-live einer finalen rechtlichen Prüfung bedarf."}]]}],"$undefined"]}],["$","div",null,{"className":"mt-10 text-pretty hyphens-auto","children":[["$","h2",null,{"className":"font-display mt-10 scroll-mt-20 text-xl font-bold tracking-tight [font-stretch:112%] first:mt-0","children":"Angaben gemäß § 5 DDG"}],["$","p",null,{"className":"text-muted-foreground mt-2 leading-relaxed","children":["Volea Sport GmbH",["$","br",null,{}],"Musterstraße 12",["$","br",null,{}],"12345 Lindenau",["$","br",null,{}],"Deutschland"]}],["$","h2",null,{"className":"font-display mt-10 scroll-mt-20 text-xl font-bold tracking-tight [font-stretch:112%] first:mt-0","children":"Vertreten durch"}],["$","p",null,{"className":"text-muted-foreground mt-2 leading-relaxed","children":"Geschäftsführer: Max Mustermann"}],["$","h2",null,{"className":"font-display mt-10 scroll-mt-20 text-xl font-bold tracking-tight [font-stretch:112%] first:mt-0","children":"Kontakt"}],["$","p",null,{"className":"text-muted-foreground mt-2 leading-relaxed","children":["E-Mail: hello@volea-padel.example",["$","br",null,{}],"Telefon: [[TBD: Telefonnummer]]"]}],["$","h2",null,{"className":"font-display mt-10 scroll-mt-20 text-xl font-bold tracking-tight [font-stretch:112%] first:mt-0","children":"Handelsregister"}],["$","p",null,{"className":"text-muted-foreground mt-2 leading-relaxed","children":["Eintragung im Handelsregister.",["$","br",null,{}],"Registergericht: [[TBD: zuständiges Amtsgericht]]",["$","br",null,{}],"Registernummer: [[TBD: HRB]]"]}],["$","h2",null,{"className":"font-display mt-10 scroll-mt-20 text-xl font-bold tracking-tight [font-stretch:112%] first:mt-0","children":"Umsatzsteuer"}],["$","p",null,{"className":"text-muted-foreground mt-2 leading-relaxed","children":"Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: [[TBD: USt-IdNr.]]"}],["$","h2",null,{"className":"font-display mt-10 scroll-mt-20 text-xl font-bold tracking-tight [font-stretch:112%] first:mt-0","children":"Verantwortlich für den Inhalt"}],["$","p",null,{"className":"text-muted-foreground mt-2 leading-relaxed","children":"[[TBD: Angabe einer verantwortlichen natürlichen Person gemäß § 18 Abs. 2 MStV — vor Veröffentlichung rechtlich zu prüfen]]"}]]}]]}]}]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":"$@5","staleTime":"$6","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L7",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L8",null,{"children":["$","$3",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Impressum | Volea Padel"}],["$","meta","1",{"name":"description","content":"Dies ist ein Arbeitsentwurf, der vor dem Go-live einer finalen rechtlichen Prüfung bedarf."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"http://localhost:3000/de/impressum/"}],["$","link","4",{"rel":"alternate","hrefLang":"en","href":"http://localhost:3000/impressum/"}],"$L9","$La","$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15"]}]}]}],"$L16"]}],"isPartial":"$@17","staleTime":"$6","varyParams":null},{"rsc":"$L18","isPartial":"$@19","staleTime":"$6","varyParams":"$1a"}],"isUpgradeableISRFallback":false,"a":"$@1b","rootVaryParams":null,"needsRuntimeRequest":"$@1c"}
+1d:I[98147,["/prj/volea/_next/static/chunks/1f09hdzg1zjb8.js"],"IconMark"]
+1e:I[96319,["/prj/volea/_next/static/chunks/1f09hdzg1zjb8.js"],"default"]
+1f:I[33321,["/prj/volea/_next/static/chunks/1f09hdzg1zjb8.js"],"default"]
+4:null
+9:["$","link","5",{"rel":"alternate","hrefLang":"de","href":"http://localhost:3000/de/impressum/"}]
+a:["$","link","6",{"rel":"alternate","hrefLang":"x-default","href":"http://localhost:3000/impressum/"}]
+b:["$","meta","7",{"property":"og:title","content":"Impressum"}]
+c:["$","meta","8",{"property":"og:description","content":"Dies ist ein Arbeitsentwurf, der vor dem Go-live einer finalen rechtlichen Prüfung bedarf."}]
+d:["$","meta","9",{"property":"og:url","content":"http://localhost:3000/de/impressum/"}]
+e:["$","meta","10",{"property":"og:site_name","content":"Volea Padel"}]
+f:["$","meta","11",{"property":"og:locale","content":"de_DE"}]
+10:["$","meta","12",{"property":"og:type","content":"website"}]
+11:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+12:["$","meta","14",{"name":"twitter:title","content":"Impressum"}]
+13:["$","meta","15",{"name":"twitter:description","content":"Dies ist ein Arbeitsentwurf, der vor dem Go-live einer finalen rechtlichen Prüfung bedarf."}]
+14:["$","link","16",{"rel":"icon","href":"/prj/volea/icon.svg?icon.21fasngnuoh7t.svg","sizes":"any","type":"image/svg+xml"}]
+15:["$","$L1d","17",{}]
+16:["$","meta",null,{"name":"next-size-adjust","content":""}]
+18:["$","$1","c",{"children":[null,["$","$L1e",null,{"parallelRouterKey":"children","template":["$","$L1f",null,{}]}]]}]
+1c:true
+6:300
+6:C
+1b:0
+17:"$undefined"
+19:"$undefined"
+5:"$undefined"

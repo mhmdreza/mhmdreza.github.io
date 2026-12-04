@@ -694,6 +694,8 @@ console.log('Built dist/first-webpage.html');
 fs.copyFileSync('snake_dark.svg', path.join(outDir, 'favicon.svg'));
 // Resume + interview book live in tracked downloads/ (written by generate_cv.py / build_public_book.py).
 if (fs.existsSync('downloads')) fs.cpSync('downloads', path.join(outDir, 'downloads'), { recursive: true });
+// Static export of the Volea padel demo, built from mhmdreza/volea-padel-club.
+if (fs.existsSync('prj')) fs.cpSync('prj', path.join(outDir, 'prj'), { recursive: true });
 console.log('Built dist/index.html (' + Math.round(Buffer.byteLength(html) / 1024) + ' KB)');
 
 const html404 = render404();

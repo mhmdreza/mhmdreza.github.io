@@ -113,6 +113,20 @@
         "LLM semantic retrieval — natural language → agent selection → SQL execution, MCP multi-domain",
         "Kafka pipelines across Polymarket, Kalshi, Hyperliquid, and Limitless"
       ]
+    },
+    {
+      "showInPdf": false,
+      "badge": "Front-end · Next.js 16",
+      "title": "Volea Padel Club",
+      "titleSuffix": "(live demo)",
+      "url": "/prj/volea/",
+      "description": "Bilingual (EN/DE) site for a fictional padel club, built as a design and engineering exercise: a scroll-driven 2.5D hall that lights itself as you scroll, a procedurally modelled 3D racket with no model files, and a playable padel game running a hand-written physics engine with a referee that applies the real rules.",
+      "tags": ["Next.js", "TypeScript", "Tailwind v4", "Three.js", "next-intl", "Playwright"],
+      "highlights": [
+        "Static demo hosted right here — every page is a real, clickable build of the app",
+        "Booking flow with a top-down hall plan, selection held in the URL, demo availability",
+        "Accessibility as a gate: axe scans on every page, reduced-motion fallbacks throughout"
+      ]
     }
   ],
   "skills": [

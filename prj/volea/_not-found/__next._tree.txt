@@ -1,0 +1,3 @@
+:HL["/prj/volea/_next/static/chunks/1uajn04z6cugb.css","style"]
+:HL["/prj/volea/_next/static/chunks/00dxq8r7cdzn4.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"9sGQb-3ee5cYeRh7t-f1d"}
